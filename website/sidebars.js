@@ -408,6 +408,7 @@ module.exports = {
 						'os/os.is64bit',
 						'os/os.isdir',
 						'os/os.isfile',
+						'os/os.ishost',
 						'os/os.islink',
 						'os/os.istarget',
 						'os/os.linkdir',

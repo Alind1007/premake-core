@@ -3,12 +3,13 @@ See [os.getSystemTags](os.getSystemTags.md) for documentation about OS tags.
 
 ### Examples ###
 ```lua
-print("Android: " .. os.istarget("android"))
-print("Mobile: " .. os.istarget("mobile"))
-print("Desktop: " .. os.istarget("desktop"))
+print("iOS: " .. tostring(os.istarget("ios")))
+print("Mobile: " .. tostring(os.istarget("mobile")))
+print("Desktop: " .. tostring(os.istarget("desktop")))
 ```
 
 ### See Also ###
+[os.ishost](os.ishost.md)
 [os.target](os.target.md)
 [os.getSystemTags](os.getSystemTags.md)
 
